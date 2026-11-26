@@ -16,6 +16,7 @@ ENTRY = (
 
 def main() -> None:
     assert "\n" not in ENTRY, "entry must be a single line"
+    assert ENTRY.isascii(), "entry must be English (ASCII only)"
     assert 1 <= len(ENTRY) <= 200, f"entry must be 1-200 chars, got {len(ENTRY)}"
     print(ENTRY)
     out_dir = "/output"
